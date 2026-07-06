@@ -1,6 +1,6 @@
 import './Contact.css';
 import { useState } from 'react';
-import {FaEnvelope,FaGithub,FaLinkedin,FaMapMarkerAlt } from "react-icons/fa";
+import {FaEnvelope,FaGithub,FaLinkedin,FaMapMarkerAlt, FaReact,FaJs,FaCss3Alt  } from "react-icons/fa";
 import emailjs from '@emailjs/browser';
 function Contact(){
     const [name,setName]=useState('');
@@ -52,7 +52,7 @@ function Contact(){
     return(
        <section id="Contact" className="contact-section">
  <div className="heading">
-  <h2>Contact Me</h2>
+  <h2>Get In Touch </h2>
   <p id='feature1'>Let's Work Together</p>
 
  </div>
@@ -119,11 +119,12 @@ function Contact(){
 
 
   <p>
-    © 2026 .  Built  and  Designed by  Karthick .
+    Designed & Developed by  Karthick
   </p>
 
   <p>
-      •  React • JavaScript • CSS
+       <FaReact />   React | <FaJs/> JavaScript  | <FaCss3Alt/> CSS
+     
   </p>
 
 </footer>

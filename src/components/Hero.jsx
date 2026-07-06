@@ -1,6 +1,6 @@
 import './Hero.css';
 import heroImg from '../assets/profile-pic.png';
-import bgImg from '../assets/bgimg.png';
+import bgImg from '../assets/new-bgimg.png';
 import {Link}from 'react-scroll';
 function Hero(){
     return(

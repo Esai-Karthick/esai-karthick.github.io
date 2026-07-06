@@ -7,28 +7,28 @@ function Sidebar(){
     <div className="slidebar">
         <div className="slide-position">
       <h2 id="slide-name">KARTHICK</h2>
-      <h5 id="position">Developer </h5>
+      <h5 id="position"> </h5>
       </div>
       <ul className="nav-links">
         <li>
             <Link to="Home" smooth={true} duration ={500} spy={true} activeClass="active" >
-             <FaHome/>
+             <FaHome className="icons"/>
              Home
              </Link>
              <Link to ="About" smooth={true} duration={500} spy={true} activeClass="active"> 
-             <FaUser/>
+             <FaUser  className="icons"/>
              About
               </Link>
               <Link to="Skills" smooth={true} duration={500} spy={true} activeClass="active">
-              <FaLaptopCode/>
+              <FaLaptopCode  className="icons"/>
               Skills
               </Link>
               <Link to="Project" smooth={true} duration={500} spy={true} activeClass="active">
-              <FaProjectDiagram/>
+              <FaProjectDiagram  className="icons"/>
               Project
               </Link>
               <Link to="Contact" smooth={ true} duration={500} spy={true} activeClass="active"> 
-              <FaEnvelope/>
+              <FaEnvelope  className="icons"/>
               Contact
               </Link>
 

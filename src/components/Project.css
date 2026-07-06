@@ -5,6 +5,8 @@
 #feature{
     margin-left: 650px;
     margin-top: 20px;
+    color:#cbd5e1;
+     padding-left: 120px;
 }
 .project-grid{
  display:grid;
@@ -13,16 +15,14 @@
  margin-top:50px;
 margin-left:250px; 
 margin-right: 40px;
-}
-.project-card{
- background:rgba(255,255,255,.05);
+}.project-card{
+ background:rgba(16,32,24,.60);
  backdrop-filter:blur(20px);
- border:1px solid rgba(255,255,255,.08);
+ border:1px solid rgba(34,197,94,.15);
  border-radius:25px;
  overflow:hidden;
  transition:.3s;
 }
-
 .project-icon2{
     padding-left: 10px;
     font-size: 20px;
@@ -30,9 +30,13 @@ margin-right: 40px;
 .project-icon{
     font-size: 20px;
     padding-right: 5px;
+   color: #73c9f8;
+}
+.project-icon svg{
+    color:34,197,94,.35;
 }
 .project-icon1{
-    font-size: 30px;
+    font-size: 30px;  
     padding-top: 0px;
     padding-right: 10px;
 }
@@ -66,8 +70,8 @@ margin-right: 40px;
 .tech-stack span{
  padding:8px 14px;
  border-radius:20px;
- background:rgba(59, 131, 246, 0.315);
- color:#60a5fa;
+ background:rgba(147, 150, 148, 0.315);
+ color:#dbdddf;
  border:1px solid rgba(59, 131, 246, 0.318);
 }
 .project-buttons{
@@ -90,12 +94,15 @@ margin-right: 40px;
  transition:.3s;
 }
 .project-buttons a:hover{
- background:#2563eb;
+ background:#25eb77;
 }
 #port{
     padding: 10px;
     padding-bottom: 30px;
-    
+    margin-top: 50px;
+}
+#task{
+     margin-top: 50px;
 }
 #port img{
     border-radius: 15px;
@@ -103,7 +110,6 @@ margin-right: 40px;
 #task,#employee{
     padding-bottom: 35px;
 }
-
 .project-stats{
  display:flex;
  justify-content: center;
@@ -134,11 +140,11 @@ margin-right: 40px;
 }
 .stat-box:hover{
  transform:translateY(-6px);
- box-shadow:0 0 25px rgba(59,130,246,.3);
+ box-shadow:0 0 30px rgba(3, 131, 71, 0.3);
 }
 .stat-icon{
  font-size:35px;
- color:#60a5fa;
+ color:#09f577;
  margin-bottom:15px;
 }
 .stat-box h3{
@@ -148,4 +154,28 @@ margin-right: 40px;
 }
 .stat-box p{
  color:#cbd5e1;
+}
+@media (max-width:480px){
+.project-content h3{
+    font-size:20px;
+}
+.project-content p{
+    font-size:14px;
+}
+.project-img{
+    height:180px;
+}
+.tech-stack span{
+    font-size:12px;
+    padding:7px 12px;
+}
+.project-buttons a{
+    font-size:14px;
+}
+.stat-box{
+    padding:25px;
+}
+.stat-box h3{
+    font-size:24px;
+}
 }

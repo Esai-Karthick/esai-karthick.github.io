@@ -9,7 +9,7 @@
 #Aboutme{
      font-weight: 800;
      font-size: 36px;
-    background:linear-gradient(90deg, #38bdf8 0%, #ffffff 35%, #ffffff 20%, #38bdf8 100%);
+    background:linear-gradient(90deg,#22c55e 0%,#ffffff 35%,#ffffff 65%,#4ade80 100%);
     background-clip:text;
     color: transparent;
     -webkit-text-fill-color: transparent;
@@ -17,6 +17,7 @@
     letter-spacing: 0.8px;
     margin-bottom: 6px;
     text-transform: none;
+    padding-left: 220px;
 }
 #sub-title{
      color: #a1aec1;
@@ -28,8 +29,8 @@
    margin-bottom: 32px;
 }
 .importand{
-     color:#60a5fa;
-    font-weight:700;
+    color:#4ade80;
+ font-weight:700;
 }
 .hero-section1{
     display: flex;
@@ -46,15 +47,16 @@
      margin-top: 25px;
 }
 .hero-right1{
-    padding-right: 25px;
+  margin-left: 150px;  
+  padding-right: 25px;
      flex:1.5;
      display:flex;
      flex-direction:column;
-    gap:25px;
+    gap:30px;
 }
 .code{
  font-size:30px;
- color:#3b82f6;
+ color:#22c55e;
  min-width:40px;
  margin-top:5px;
 
@@ -86,17 +88,17 @@
   border-radius:25px;
   background:rgba(255,255,255,.05);
   backdrop-filter:blur(20px);
-  border:1px solid rgba(255,255,255,.08);
+  border:1px solid rgba(34,197,94,.12);
   text-align:center;
   transition:.3s;
 }
 .about-card:hover{
   transform:translateY(-8px);
-  box-shadow:0 0 25px rgba(59,130,246,.3);
+  box-shadow:0 0 25px rgba(34,197,94,.35);
 }
 .card-icon{
   font-size:40px;
-  color:#3b82f6;
+  color:#22c55e;
   margin-bottom:20px;
 }
 .about-card h3{
@@ -110,8 +112,8 @@
 .about-card span{
   display:block;
   margin-top:15px;
-  color:#60a5fa;
-  font-weight:600;
+  color:#4ade80;
+ font-weight:600;
 }
 .skill-tags{
   display:flex;
@@ -123,7 +125,41 @@
 .skill-tags span{
   padding:8px 14px;
   border-radius:20px;
-  background:rgba(59,130,246,.15);
-  color:#60a5fa;
-  border:1px solid rgba(59,130,246,.25);
+  background:rgba(34,197,94,.12);
+  color:#dcfce7;
+  border:1px solid rgba(34,197,94,.30);
+  transition:.3s;
+}
+@media (max-width:480px){
+#Aboutme{
+    font-size:26px;
+}
+.card1{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+.card1 p{
+    text-align:center;
+    font-size:14px;
+}
+.code{
+    font-size:28px;
+}
+.about-card{
+    padding:18px;
+}
+.about-card h3{
+    font-size:20px;
+}
+.about-card p{
+    font-size:14px;
+}
+.skill-tags{
+    gap:8px;
+}
+.skill-tags span{
+    padding:7px 12px;
+    font-size:12px;
+}
 }

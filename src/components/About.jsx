@@ -9,14 +9,9 @@ function About(){
         <section id="About" className='About-section'>
            <div  className='heading'>
              <h2 id='Aboutme'>About Me </h2>
-            <p id='sub-title'> Get to Know Me Better</p>
              </div>
         <div className="hero-section1">
-             <div className="hero-left1"data-aos="fade-right">
-            <div className='hero-left1'> 
-                 <div className='profile-wrapper'> 
-                     <img src={abtImg} alt='image'/> </div> </div> 
-                    </div>
+            
              <div className="hero-right1" data-aos="fade-left">
             <div className='hero-right1'> 
                 <div className='card1'>  <FaGraduationCap className='code'/> <p>  I'm  Computer Science Engineering <span className='importand'>Diploma Graduate (2026)</span> with a strong intrest in Full Stack Development </p> </div>

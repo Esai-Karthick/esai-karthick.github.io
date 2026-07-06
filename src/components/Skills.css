@@ -4,13 +4,14 @@
     margin-bottom: 120px;
 }
 #sub-name{
-      color: #a1aec1;
+     color:#cbd5e1;
    font-size: 16px;
    font-weight: 500;
    text-align: center;
    letter-spacing: 0.5px;
    margin-top: 0;
    margin-bottom: 32px;
+    padding-left: 220px;
 }
 .heading h2{
      font-weight: 800;
@@ -23,6 +24,7 @@
     letter-spacing: 0.8px;
     margin-bottom: 6px;
     text-transform: none;
+    padding-left: 220px;
 }
 .skills-section{
  min-height:100vh;
@@ -48,7 +50,7 @@
 
 .skill-card:hover{
  transform:translateY(-8px);
- box-shadow:0 0 30px rgba(59,130,246,.3);
+box-shadow:0 0 30px rgba(34,197,94,.35);
 }
 .skill-card h3{
  color:white;
@@ -63,9 +65,10 @@
 .skill-tags span{
  padding:10px 16px;
  border-radius:25px;
- background:rgba(59,130,246,.15);
- color:#60a5fa;
- border: 1px solid rgba(59,130,246,.25);
+ background:rgba(34,197,94,.12);
+ color:#e8fff0;
+ border:1px solid rgba(34,197,94,.35);
+
 }
 .skill-item{
  display:flex;
@@ -80,9 +83,35 @@
 }
 .skill-item:hover{
  transform:translateY(-3px);
- box-shadow: 0 0 20px rgba(59,130,246,.4);
+ box-shadow:0 0 30px rgba(34,197,94,.35);
+ 
 }
 .skill-item svg{
  font-size:24px;
- color:#60a5fa;
+ color:#22c55e;
+}
+@media (max-width:480px){
+.skills-section{
+    padding:50px 15px;
+}
+.skill-card{
+    padding:22px;
+}
+.skill-card h3{
+    font-size:22px;
+}
+.skill-item{
+    padding:10px 14px;
+    font-size:14px;
+}
+.skill-item svg{
+    font-size:20px;
+}
+.skill-tags span{
+    font-size:12px;
+    padding:8px 12px;
+}
+#sub-name{
+    font-size:14px;
+}
 }

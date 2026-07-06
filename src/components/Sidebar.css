@@ -6,7 +6,7 @@
   height:95vh;
   background:transparent;
   backdrop-filter:blur(10px);
-  border:1px solid rgba(59, 131, 246, 0.821);
+  border:1px solid rgba(24, 155, 10, 0.821);
   border-radius:25px;
   padding:10px;
   z-index:1000;
@@ -17,7 +17,7 @@
 #slide-name{
  font-size: 23px;
  margin-left: 30px;
-
+margin-top: 20px;
 }
 #position{
     padding-top:0px;
@@ -53,12 +53,13 @@
 }
 .nav-links a:hover{
   transform:translateX(8px);
-  background: rgba(83, 147, 251, 0.396);
+  background: rgba(41, 241, 115, 0.396);
   box-shadow:0 0 15px rgba(59,130,246,0.4);
   margin-right: 15px;
+ 
 }
 .cv-btn{
-  background:#0750ef;
+  background:#057d3d;
  color:white;
  border:none;
  font-weight: 600;
@@ -68,14 +69,32 @@
  cursor:pointer;
  margin-top: 100px;
  margin-left: 17px;
- box-shadow:0 0 10px rgba(59,130,246,.5);
+ box-shadow:0 0 10px rgba(197, 199, 202, 0.5);
 }
 .cv-btn:hover{
   transform:translateY(-3px);
-  box-shadow:0 0 20px rgba(66, 115, 241, 0.905);
+  box-shadow:0 0 20px rgba(109, 250, 104, 0.905);
 }
 .cv-btn a {
   color: white;
   text-decoration: none;
 }
-
+@media (max-width:480px){
+.slidebar{
+    padding:15px;
+}
+#slide-name{
+    font-size:22px;
+}
+#position{
+    font-size:14px;
+}
+.nav-links a{
+    padding:12px;
+    font-size:14px;
+}
+.cv-btn{
+    padding:14px;
+    font-size:14px;
+}
+}

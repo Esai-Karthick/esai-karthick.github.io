@@ -6,7 +6,7 @@ import Contact from './components/Contact';
 import About from './components/About';
 import Project from './components/Project';
 import Skills from './components/Skills';
-import bgImg from './assets/bgimg.png';
+import bgImg from './assets/new-bgimg.png';
 import { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
