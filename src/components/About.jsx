@@ -14,10 +14,10 @@ function About(){
             
              <div className="hero-right1" data-aos="fade-left">
             <div className='hero-right1'> 
-                <div className='card1'>  <FaGraduationCap className='code'/> <p>  I'm  Computer Science Engineering <span className='importand'>Diploma Graduate (2026)</span> with a strong intrest in Full Stack Development </p> </div>
+                <div className='card1'>  <FaGraduationCap className='code'/> <p>  I'm  Computer Science Engineering <span className='importand'>Diploma Graduate (2026)</span> with a strong interest in Full Stack Development </p> </div>
            
             <div className='card1'> 
-                <FaCode className='code'/> <p> I enjoy building responsive and User-Friendly web Applications using <span className='importand'> Java , PostgresSQL , HTML , CSS , Rect.js and Java Script  </span> </p>
+                <FaCode className='code'/> <p> I enjoy building responsive and User-Friendly web Applications using <span className='importand'> Java,  PostgresSQL,  HTML,  CSS,  React and Java Script  </span> </p>
                  </div>
             <div className='card1'>
                  <FaCrosshairs className='code'/>  <p>Currently,I'm focused on improving my <span className='importand'> Backend Development Skills , Database design </span> knowledge and <span className='importand'>Modern Web  Application Architecture</span> </p> </div>

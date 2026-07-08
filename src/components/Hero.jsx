@@ -50,7 +50,7 @@ function Hero(){
                  <div className='learning-card'> ⚡ 
                     Currently Learning 
 
-                    Advance System Design and Cloud Technologies
+                    Advanced System Design and Cloud Technologies
                  </div>
                  <div className="card-glow"></div>
                   </div>
