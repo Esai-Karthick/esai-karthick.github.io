@@ -9,7 +9,7 @@ function Project(){
         <>
         <section id='Project' className="Project1">
             <div className="heading">
-                <h2>Projects</h2>
+                <h2 id='head12'>Projects</h2>
                 <p id='feature'>Featured Work & Applications</p>
             </div>
             <div className="project-grid">

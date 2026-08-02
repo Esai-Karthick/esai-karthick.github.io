@@ -52,7 +52,7 @@ function Contact(){
     return(
        <section id="Contact" className="contact-section">
  <div className="heading">
-  <h2>Get In Touch </h2>
+  <h2 id='last12'>Get In Touch </h2>
   <p id='feature1'>Let's Work Together</p>
 
  </div>

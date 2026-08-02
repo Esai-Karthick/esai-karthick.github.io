@@ -7,7 +7,7 @@ function Skills(){
      
       <section id="Skills" className="skills-section">
       
-  <div className="heading">
+  <div className="heading" id='head1'>
     <h2>Skills</h2>
     <p id='sub-name'>Technologies & Tools I Work With</p>
   </div>
