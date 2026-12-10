@@ -118,6 +118,26 @@ margin-top: 20px;
    RESPONSIVE
 =========================== */
 
+@media (max-width:1024px){
+.slidebar{
+    width:170px;
+    padding:8px;
+}
+#slide-name{
+    font-size:20px;
+    margin-left:16px;
+}
+.nav-links a{
+    padding:12px;
+    font-size:15px;
+}
+.cv-btn{
+    padding:12px 20px;
+    margin-top:60px;
+    margin-left:10px;
+}
+}
+
 @media (max-width:768px){
 
 /* Hide Desktop Sidebar */

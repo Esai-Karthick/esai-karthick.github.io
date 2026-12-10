@@ -3,18 +3,25 @@
   display:flex;
   justify-content:space-between;
   align-items:center;
-  padding:60px;
-  gap:50px;
+  padding:60px 40px;
+  gap:40px;
   position: relative;
   overflow: hidden;
-  margin-bottom: 150px;
+  margin-bottom: 120px;
+}
+.hero > .hero-left1,
+.hero > .hero-right1{
+  flex:1;
+  min-width:0;
+  margin:0;
+  padding:0;
 }
 .welcome{
     line-height:normal;
 }
 .hero-left{
-   padding-left: 250px;
-    flex:1;
+   padding-left:0;
+   flex:1;
 }
 .hero-left h5{
   font-size:2rem;
@@ -33,15 +40,15 @@
 }
 #tech{
     color: white;
-    padding-right: 300px;
-   
+    width:100%;
+    margin:0;
 }
 .hero-buttons{
  display:flex;
+ flex-wrap:wrap;
  gap:20px;
  margin-top:30px;
- padding-left: 30px;
- padding: 18px;
+ padding: 18px 0;
 }
 .Main-btn{
   background:#16a34a;
@@ -93,13 +100,14 @@ color:#dcfce7;
     flex: 1;
     display: flex;
     justify-content: center;
-    padding-left: 40px;
-    
-
+    padding-left: 0;
 }
 .glass-card{
- width:460px;
- min-height:650px;
+ width:100%;
+ max-width:440px;
+ min-height:620px;
+ padding:0 20px 24px;
+ box-sizing:border-box;
  position:relative;
  border-radius:40px;
  background:rgba(255,255,255,.04);
@@ -110,11 +118,9 @@ color:#dcfce7;
  box-shadow:0 8px 32px rgba(0,0,0,.35),0 0 60px rgba(34,197,94,.18),inset 0 1px 1px rgba(255,255,255,.18);
 }   
 .profile-wrapper{
- padding-top: 30px;
  width:220px;
  height:220px;
- margin-top:30px;
- margin-left: 110px;
+ margin:30px auto 0;
  border-radius:50%;
  padding:5px;
  overflow: hidden;
@@ -181,6 +187,7 @@ color:#e5e7eb;
 .card-glow{
  position:absolute;
  width:300px;
+ max-width:100%;
  height:120px;
  background:rgba(34,197,94,.25);
  filter:blur(80px);
@@ -188,14 +195,43 @@ color:#e5e7eb;
  left:50%;
  transform:translateX(-50%);
 } 
-@media (max-width:420px){
+@media (max-width:1024px){
 .hero{
     flex-direction:column;
     justify-content:center;
     align-items:center;
-    gap:35px;
-    padding:90px 15px 40px;
+    padding:50px 24px;
+    gap:36px;
     margin-bottom:80px;
+}
+.hero-left{
+    width:100%;
+    max-width:620px;
+    text-align:center;
+}
+.description{
+    margin-inline:auto;
+}
+.hero-buttons,
+.technology{
+    justify-content:center;
+}
+.hero-right{
+    width:100%;
+}
+.glass-card{
+    max-width:420px;
+    min-height:auto;
+}
+}
+@media (max-width:768px){
+.hero{
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    padding:95px 16px 40px;
+    margin-bottom:60px;
 }
 .hero-left{
     padding-left:0;
@@ -213,11 +249,19 @@ color:#e5e7eb;
     font-size:2rem;
 }
 .hero-left h5{
-    font-size:1.2rem;
+    font-size:1.25rem;
 }
 .description{
-    font-size:14px;
+    font-size:14.5px;
     line-height:1.7;
+}
+.hero-buttons{
+    flex-direction:column;
+    width:100%;
+    padding:10px 0;
+}
+.hero-buttons a{
+    width:100%;
 }
 .Main-btn,
 .second-btn{
@@ -226,15 +270,17 @@ color:#e5e7eb;
     padding:14px;
 }.glass-card{
     width:100%;
-    max-width:350px;
+    max-width:360px;
+    min-height:auto;
     border-radius:25px;
     margin:0 auto;
+    padding:0 15px 20px;
 }
 .profile-wrapper{
     width:150px;
     height:150px;
 
-    margin:30px auto 0;
+    margin:25px auto 0;
 
     padding:5px;
 
@@ -251,21 +297,27 @@ color:#e5e7eb;
     border-radius:50%;
 }
 .badge{
-    margin:20px;
+    margin:20px auto 0;
     font-size:14px;
-    padding-right: 25px;
+    padding:10px;
 }
 .start{
     flex-direction:column;
     align-items:center;
     gap:15px;
+    margin-top:25px;
 }
 .learning-card{
-    margin:20px 15px;
+    margin:20px 0 0;
+    padding:16px;
     font-size:14px;
 }
+.technology{
+    gap:10px;
+    margin-top:30px;
+}
 .technology span{
-    font-size:12px;
-    padding:6px 10px;
+    font-size:12.5px;
+    padding:6px 12px;
 }
 }

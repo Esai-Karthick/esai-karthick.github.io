@@ -1,26 +1,28 @@
+.Project1,
 .project1{
     background: transparent;
-   
+    padding: 60px 40px 20px;
 }
 #feature{
-    margin-left: 650px;
-    margin-top: 20px;
+    margin-left: 0;
+    margin-top: 12px;
     color:#cbd5e1;
-     padding-left: 120px;
+    padding-left: 0;
+    text-align: center;
 }
 .project-grid{
  display:grid;
  grid-template-columns:repeat(2,1fr);
- gap:40px;
- margin-top:50px;
-margin-left:250px; 
-margin-right: 40px;
+ gap:36px;
+ margin:50px auto 0;
+ max-width:1100px;
 }.project-card{
  background:rgba(16,32,24,.60);
  backdrop-filter:blur(20px);
  border:1px solid rgba(34,197,94,.15);
  border-radius:25px;
  overflow:hidden;
+ box-sizing:border-box;
  transition:.3s;
 }
 .project-icon2{
@@ -113,24 +115,27 @@ margin-right: 40px;
 .project-stats{
  display:flex;
  justify-content: center;
+ flex-wrap:wrap;
  gap: 25px;
- margin-top:80px;
- margin-bottom: 150px;
+ margin:60px auto 120px;
+ padding: 0 40px;
+ max-width: 1100px;
 }
 #modern{
-    margin-left: 50px;
+    margin-left: 0;
 }
 #web{
-    margin-left: 25px;
+    margin-left: 0;
 }
 #fst-box{
-    margin-left: 180px;
+    margin-left: 0;
 }
 .stat-box{
- flex:none;
+ flex:1 1 220px;
+ max-width:280px;
  text-align:center;
  padding:30px !important;
- width: 250px;
+ box-sizing:border-box;
  border-radius:25px;
  margin-right:0px;
  background:rgba(255,255,255,.05);
@@ -167,21 +172,42 @@ margin-right: 40px;
     letter-spacing: 0.8px;
     margin-bottom: 6px;
     text-transform: none;
-    padding-left: 10px;
-    margin-left: 190px;
+    padding-left: 0;
+    margin-left: 0;
 }
-@media (max-width:420px){
+@media (max-width:1024px){
+.Project1,
+.project1{
+    padding:50px 24px 20px;
+}
+.project-grid{
+    gap:24px;
+}
+.project-wrapper{
+    min-width:0;
+}
+.project-buttons{
+    flex-wrap:wrap;
+}
+.project-stats{
+    padding:0 24px;
+    margin:50px auto 80px;
+}
+}
+@media (max-width:768px){
 
+.Project1,
 .project1{
 
-    padding:80px 15px 40px;
+    padding:80px 16px 20px;
 
 }
 #head12{
-    margin-right: 65px;
-    margin-left: 50px;
+    margin:0;
+    padding-left:0 !important;
 }
 
+.Project1 .heading h2,
 .project1 .heading h2{
 
     font-size:30px;
@@ -195,10 +221,11 @@ margin-right: 40px;
 #feature{
 
    
-    margin-top: 25px;
-    margin-bottom: 22px;
+    margin-top: 12px;
+    margin-bottom: 24px;
     text-align:center;
-    margin-left:-100px;
+    margin-left:0;
+    padding-left:0;
     font-size:15px;
 
 }
@@ -207,17 +234,16 @@ margin-right: 40px;
 
     grid-template-columns:1fr;
 
-    margin:0;
+    margin:24px 0 0;
 
-    gap:25px;
+    gap:24px;
 
 }
 
 .project-card{
 
     width:100%;
-    margin-left: 1px;
-    margin-right: 50px;
+    margin:0 !important;
     box-sizing:border-box;
 
 }
@@ -276,13 +302,17 @@ margin-right: 40px;
 
     gap:20px;
 
-    margin:50px 0;
+    margin:40px 0 60px;
+
+    padding:0 16px;
 
 }
 
 .stat-box{
 
     width:100%;
+
+    max-width:none;
 
     margin:0 !important;
 

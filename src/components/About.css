@@ -1,7 +1,7 @@
 .About-section{
     background: transparent;
-    margin-left: 0px;
-    margin-bottom: 120px;
+    padding: 60px 40px;
+    margin-bottom: 100px;
 }
 .heading{
     font-family: Arial, Helvetica, sans-serif;
@@ -17,7 +17,7 @@
     letter-spacing: 0.8px;
     margin-bottom: 6px;
     text-transform: none;
-    padding-left: 220px;
+    padding-left: 0;
 }
 #sub-title{
      color: #a1aec1;
@@ -39,17 +39,20 @@
     
     margin-top: 50px
 }
-.hero-left1{
+.About-section .hero-left1{
      flex:1;
       display:flex;
      justify-content:center;
-     padding-left: 50px;
+     padding-left: 0;
      margin-top: 25px;
 }
-.hero-right1{
-  margin-left: 150px;  
-  padding-right: 25px;
-     flex:1.5;
+.About-section .hero-right1{
+     margin-left: 0;
+     padding-right: 0;
+     width: 100%;
+     max-width: 900px;
+     margin-inline: auto;
+     flex:1;
      display:flex;
      flex-direction:column;
     gap:30px;
@@ -74,16 +77,15 @@
 .about-cards{
   display:flex;
   gap:20px;
-  margin-top:50px;
+  margin:50px auto 0;
+  max-width:1100px;
   justify-content:center;
   flex-wrap:wrap;
-  margin-left: 15%;
-  margin-right: 70px;
-  padding-right: 15px;
 }
 .about-card{
-  flex:1;
-  min-width:280px;
+  flex:1 1 260px;
+  min-width:240px;
+  box-sizing:border-box;
   padding:20px;
   border-radius:25px;
   background:rgba(255,255,255,.05);
@@ -131,11 +133,22 @@
   transition:.3s;
 }
 
-@media (max-width:420px){
+@media (max-width:1024px){
+    .About-section{
+        padding:50px 24px;
+        margin-bottom:80px;
+    }
+    .about-card{
+        flex:1 1 220px;
+        min-width:200px;
+    }
+}
+
+@media (max-width:768px){
 
     .About-section{
-        padding:80px 15px 40px;
-        margin-bottom:80px;
+        padding:80px 16px 40px;
+        margin-bottom:60px;
     }
 
     #Aboutme{
@@ -149,7 +162,7 @@
         margin-top:35px;
     }
 
-    .hero-right1{
+    .About-section .hero-right1{
         width:100%;
         margin:0;
         padding:0;
@@ -182,7 +195,6 @@
         margin:35px 0 0;
 
         padding:0;
-        margin-right:80px ;
         flex-direction:column;
 
         gap:20px;

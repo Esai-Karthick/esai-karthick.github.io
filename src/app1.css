@@ -6,4 +6,22 @@
   background-repeat:no-repeat;
   background-attachment:fixed;
   background-color: brown;
+  overflow-x:hidden;
+}
+.App-container > section,
+.App-container > .footer1{
+  margin-left:220px;
+  box-sizing:border-box;
+}
+@media (max-width:1024px){
+  .App-container > section,
+  .App-container > .footer1{
+    margin-left:195px;
+  }
+}
+@media (max-width:768px){
+  .App-container > section,
+  .App-container > .footer1{
+    margin-left:0;
+  }
 }
