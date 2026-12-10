@@ -119,7 +119,7 @@ function Sidebar() {
 
         <button className="cv-btn">
 
-          <a href="/karthik.pdf" download>
+          <a href="/esai-karthick-resume.pdf" download="esai-karthick-resume.pdf">
 
             Download CV
 
@@ -179,8 +179,8 @@ function Sidebar() {
         </Link>
 
         <a
-          href="/karthik.pdf"
-          download
+          href="/esai-karthick-resume.pdf"
+          download="esai-karthick-resume.pdf"
           onClick={closeMenu}
         >
           Download CV

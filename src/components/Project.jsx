@@ -3,7 +3,8 @@ import studentImg from '../assets/poroject-pic1.png';
 import employeeImg from '../assets/project-pic2.png';
 import taskImg from '../assets/project-pic3.png';
 import portImg from '../assets/project-pic4.png';
-import {FaCss3Alt,FaJs,FaReact,FaGithub,FaExternalLinkAlt, FaTrophy,FaHtml5,FaCode,FaRocket} from 'react-icons/fa';
+import {FaCss3Alt,FaJs,FaReact,FaGithub,FaExternalLinkAlt, FaTrophy,FaHtml5,FaCode,FaRocket,FaJava} from 'react-icons/fa';
+import { SiSpringboot, SiPostgresql } from 'react-icons/si';
 function Project(){
     return(
         <>
@@ -18,13 +19,16 @@ function Project(){
         <div className="project-card" id='student'>
      <img src={studentImg} alt="Student Management" className="project-img"/>
         <div className="project-content">
-          <h3>Student Management Portal</h3>
+          <h3>BB-Eco-System</h3>
           <p>
-            Student registration, validation and CRUD operations with a responsive dashboard interface.</p>
+            A full-stack student management system built with React, Java Spring Boot, and PostgreSQL.</p>
          <div className="tech-stack">
            <span> <FaReact  className='project-icon'/>  React</span>
            <span><FaJs  className='project-icon'/>  JavaScript</span>
            <span> <FaCss3Alt  className='project-icon'/>   CSS</span>
+           <span> <FaJava className='project-icon'/> Java</span>
+           <span> <SiSpringboot className='project-icon'/> Spring Boot</span>
+           <span> <SiPostgresql className='project-icon'/> PostgreSQL</span>
           </div>
           <div className="project-buttons">
            <a href="https://github.com/karthikesai1-crypto/student-management-portal.git" id='git-btn'> <FaGithub className='project-icon1'/>  GitHub</a>

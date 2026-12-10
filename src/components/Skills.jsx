@@ -1,6 +1,6 @@
 import './Skills.css';
 import {FaHtml5,FaCss3Alt,FaJs,FaReact,FaJava,FaGitAlt,FaGithub} from "react-icons/fa";
-import { SiPostgresql } from "react-icons/si";
+import { SiPostgresql, SiSpringboot, SiPostman, SiDocker } from "react-icons/si";
 import{ VscCode} from "react-icons/vsc";
 function Skills(){
     return(
@@ -38,6 +38,9 @@ function Skills(){
          <div className='skill-item'> 
             <FaJava/>
         <span>Java</span> </div> 
+         <div className='skill-item'> 
+            <SiSpringboot/>
+        <span>Spring Boot</span> </div> 
      </div>
     </div>
    </div>
@@ -64,6 +67,12 @@ function Skills(){
         <div className='skill-item'>
             <VscCode/>  
         <span>VS Code</span> </div>
+        <div className='skill-item'>
+            <SiPostman/>
+        <span>Postman</span> </div>
+        <div className='skill-item'>
+            <SiDocker/>
+        <span>Docker</span> </div>
       </div>
     </div>
     </div>
