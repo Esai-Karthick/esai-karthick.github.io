@@ -65,7 +65,7 @@ function Contact(){
     <div>
 
      <h4>Email</h4>
-     <p>karthikesai1@gmail.com</p>
+     <p><a href="mailto:karthikesai1@gmail.com" style={{ color: "inherit", textDecoration: "none" }}>karthikesai1@gmail.com</a></p>
 
     </div>
 
@@ -76,7 +76,7 @@ function Contact(){
 
     <div>
      <h4>LinkedIn</h4>
-     <p>www.linkedin.com/in/esai-karthick-g</p>
+     <p><a href="https://www.linkedin.com/in/esai-karthick-g" target="_blank" rel="noreferrer" style={{ color: "inherit", textDecoration: "none" }}>www.linkedin.com/in/esai-karthick-g</a></p>
     </div>
 
    </div>
@@ -85,7 +85,7 @@ function Contact(){
     <FaGithub className="contact-icon"/>
     <div>
      <h4>GitHub</h4>
-     <p>https://github.com/karthikesai1-crypto</p>
+     <p><a href="https://github.com/Esai-Karthick" target="_blank" rel="noreferrer" style={{ color: "inherit", textDecoration: "none" }}>https://github.com/Esai-Karthick</a></p>
     </div>
 
    </div>
@@ -93,7 +93,7 @@ function Contact(){
     <FaMapMarkerAlt className="contact-icon"/>
     <div>
      <h4>Location</h4>
-     <p> Tirunelveli , Tamil Nadu , India</p>
+     <p>Tirunelveli, Tamil Nadu, India</p>
 
     </div>
 

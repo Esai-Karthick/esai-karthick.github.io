@@ -15,7 +15,7 @@ function Hero(){
            <h5>Full Stack Developer</h5>
             </div>
         <div className='border'></div>
-        <p className='description'> I build scalable web Application using Java, PostgresSQl , React and  modern technologies...</p>
+        <p className='description'> I build scalable web applications using Java, PostgreSQL, React and modern technologies.</p>
         <div className='hero-buttons'> 
             <Link  to="Project" smooth={true} duration={500} spy={true} activeClass="active"> 
             <button className='Main-btn'>View My Work →</button> 
@@ -43,7 +43,7 @@ function Hero(){
                  <img src={heroImg} alt='Profile'/> </div>
                  <div className='badge'> Full Stack Developer</div>
                  <div className='start'>
-                 <div> <h3>3+</h3> <p> Projects</p></div>
+                 <div> <h3>4+</h3> <p> Projects</p></div>
                  <div> <h3>5+ </h3> <p> Technologies</p> </div>
                  <div> <h3>1+ </h3> <p> learning </p></div>
                  </div>

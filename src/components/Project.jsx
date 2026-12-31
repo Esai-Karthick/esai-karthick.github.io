@@ -30,10 +30,6 @@ function Project(){
            <span> <SiSpringboot className='project-icon'/> Spring Boot</span>
            <span> <SiPostgresql className='project-icon'/> PostgreSQL</span>
           </div>
-          <div className="project-buttons">
-           <a href="https://github.com/Esai-Karthick/BB-Eco-System" target="_blank" rel="noopener noreferrer" id='git-btn'> <FaGithub className='project-icon1'/>  GitHub</a>
-           <a href="#">  Live Demo <FaExternalLinkAlt className='project-icon2'/> </a>
-         </div>
          </div>
         </div>
        </div>
@@ -52,7 +48,6 @@ function Project(){
                 </div>
                  <div className="project-buttons">
            <a href="https://github.com/Esai-Karthick/employee-directory-portal" target="_blank" rel="noopener noreferrer" id='git-btn'> <FaGithub className='project-icon1'/>  GitHub</a>
-           <a href="#">  Live Demo <FaExternalLinkAlt className='project-icon2'/> </a>
          </div>
             </div>
         </div>
@@ -68,12 +63,8 @@ function Project(){
                 <div className='tech-stack'>
                     <span> <FaHtml5 className='project-icon'/> HTML</span>
                     <span> <FaCss3Alt className='project-icon'/> CSS</span>
-                    <span> <FaJs className='project-icon'/> Java Script</span>
+                    <span> <FaJs className='project-icon'/> JavaScript</span>
                 </div>
-                     <div className="project-buttons">
-           <a href="#" id='git-btn'> <FaGithub className='project-icon1'/>  GitHub</a>
-           <a href="#">  Live Demo <FaExternalLinkAlt className='project-icon2'/> </a>
-         </div>
             </div>
         </div>
         </div>
@@ -89,11 +80,11 @@ function Project(){
             <div className='tech-stack' id='crt'>
                 <span> <FaReact className='project-icon'/> React</span>
                  <span> <FaCss3Alt className='project-icon'/> CSS</span>
-                 <span> <FaJs className='project-icon'/> Java Script</span>
+                 <span> <FaJs className='project-icon'/> JavaScript</span>
             </div>
             <div className="project-buttons">
            <a href="https://github.com/Esai-Karthick/Portfolio-website" target="_blank" rel="noopener noreferrer" id='git-btn'> <FaGithub className='project-icon1'/>  GitHub</a>
-           <a href="#">  Live Demo <FaExternalLinkAlt className='project-icon2'/> </a>
+           <a href="https://esai-karthick.github.io/" target="_blank" rel="noopener noreferrer">  Live Demo <FaExternalLinkAlt className='project-icon2'/> </a>
          </div>
         </div>
         </div>
